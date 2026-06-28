@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zarephath Mission High School - Teachers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, var(--royal-blue), var(--royal-blue-light));
+            color: var(--white);
+            text-align: center;
+            padding: 120px 0 60px;
+            margin-top: 90px;
+        }
+        .page-header h1 { font-size: 2.5rem; }
+        .teachers-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .teacher-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px var(--shadow);
+            transition: all 0.3s;
+        }
+        .teacher-card:hover { transform: translateY(-10px); }
+        .teacher-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .teacher-info { padding: 25px; text-align: center; }
+        .teacher-info h3 { color: var(--royal-blue); margin-bottom: 5px; }
+        .teacher-info .subject { color: var(--gold); font-weight: 500; margin-bottom: 10px; }
+        .teacher-info .qualification { color: var(--dark-light); margin-bottom: 15px; }
+        @media (max-width: 1024px) {
+            .teachers-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 768px) {
+            .teachers-grid { grid-template-columns: 1fr; }
+            .page-header { margin-top: 80px; }
+        }
+    </style>
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="loader"><i class="fas fa-graduation-cap"></i><p>Loading...</p></div>
+    </div>
+
+    <a href="https://wa.me/917477258422" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+917477258422" class="call-float"><i class="fas fa-phone"></i></a>
+
+    <header id="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.svg" alt="Logo" class="logo-img">
+                <div class="logo-text">
+                    <h1>Zarephath Mission High School</h1>
+                    <p class="tagline">Knowledge • Character • Excellence</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="admission.html">Admissions</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="teachers.html" class="active">Teachers</a></li>
+                    <li><a href="notices.html">Notices</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+                <button id="dark-mode-btn"><i class="fas fa-moon"></i></button>
+                <button id="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search...">
+            <button id="close-search"><i class="fas fa-times"></i></button>
+        </div>
+    </div>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Teachers</h1>
+            <p>Meet our dedicated educators</p>
+        </div>
+    </div>
+
+    <section style="padding: 60px 0;">
+        <div class="container">
+            <div class="teachers-grid">
+                <div class="teacher-card">
+                    <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20female%20teacher%20portrait%20friendly%20smile&image_size=square" alt="Teacher" class="teacher-img">
+                    <div class="teacher-info">
+                        <h3>Ms. Anjali Sharma</h3>
+                        <p class="subject">English</p>
+                        <p class="qualification">M.A. English, B.Ed.</p>
+                        <p>Experience: 10+ years</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20male%20teacher%20portrait%20friendly%20smile&image_size=square" alt="Teacher" class="teacher-img">
+                    <div class="teacher-info">
+                        <h3>Mr. Rajesh Kumar</h3>
+                        <p class="subject">Mathematics</p>
+                        <p class="qualification">M.Sc. Mathematics, B.Ed.</p>
+                        <p>Experience: 12+ years</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20female%20science%20teacher%20portrait&image_size=square" alt="Teacher" class="teacher-img">
+                    <div class="teacher-info">
+                        <h3>Dr. Priya Singh</h3>
+                        <p class="subject">Science</p>
+                        <p class="qualification">Ph.D. Chemistry, B.Ed.</p>
+                        <p>Experience: 15+ years</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20male%20social%20science%20teacher%20portrait&image_size=square" alt="Teacher" class="teacher-img">
+                    <div class="teacher-info">
+                        <h3>Mr. Amit Patel</h3>
+                        <p class="subject">Social Science</p>
+                        <p class="qualification">M.A. History, B.Ed.</p>
+                        <p>Experience: 8+ years</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20female%20computer%20teacher%20portrait&image_size=square" alt="Teacher" class="teacher-img">
+                    <div class="teacher-info">
+                        <h3>Ms. Neha Gupta</h3>
+                        <p class="subject">Computer Science</p>
+                        <p class="qualification">B.Tech Computer Science</p>
+                        <p>Experience: 6+ years</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20male%20hindi%20teacher%20portrait&image_size=square" alt="Teacher" class="teacher-img">
+                    <div class="teacher-info">
+                        <h3>Mr. Vijay Mishra</h3>
+                        <p class="subject">Hindi</p>
+                        <p class="qualification">M.A. Hindi, B.Ed.</p>
+                        <p>Experience: 14+ years</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="images/logo.svg" alt="Logo" class="logo-img">
+                        <h3>Zarephath Mission High School</h3>
+                    </div>
+                    <p>Knowledge • Character • Excellence</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="admission.html">Admissions</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><a href="teachers.html">Teachers</a></li>
+                        <li><a href="notices.html">Notices</a></li>
+                        <li><a href="#">Downloads</a></li>
+                        <li><a href="#">School Bus</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> School Address, City</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+917477258422">7477258422</a></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919131295422">9131295422</a></li>
+                        <li><i class="fas fa-envelope"></i> info@zarephathmission.edu</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zarephath Mission High School. All Rights Reserved.</p>
+                <p>Designed by Gladson Shaji, Administrative Manager</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

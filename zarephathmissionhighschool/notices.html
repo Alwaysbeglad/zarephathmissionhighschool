@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zarephath Mission High School - Notices</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, var(--royal-blue), var(--royal-blue-light));
+            color: var(--white);
+            text-align: center;
+            padding: 120px 0 60px;
+            margin-top: 90px;
+        }
+        .page-header h1 { font-size: 2.5rem; }
+        .notices-section { padding: 60px 0; }
+        .notices-list { display: flex; flex-direction: column; gap: 20px; }
+        .notice-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px var(--shadow);
+            border-left: 5px solid var(--royal-blue);
+            transition: all 0.3s;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .notice-card:hover { transform: translateX(10px); }
+        .notice-content { flex: 1; }
+        .notice-meta {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+        }
+        .notice-date, .notice-category {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--dark-light);
+            font-size: 0.9rem;
+        }
+        .notice-date i, .notice-category i { color: var(--gold); }
+        .notice-card h3 { color: var(--royal-blue); margin-bottom: 10px; }
+        .badge {
+            background: var(--gold);
+            color: var(--dark);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        @media (max-width: 768px) {
+            .page-header { margin-top: 80px; }
+            .notice-card { flex-direction: column; align-items: flex-start; gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="loader"><i class="fas fa-graduation-cap"></i><p>Loading...</p></div>
+    </div>
+
+    <a href="https://wa.me/917477258422" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+917477258422" class="call-float"><i class="fas fa-phone"></i></a>
+
+    <header id="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.svg" alt="Logo" class="logo-img">
+                <div class="logo-text">
+                    <h1>Zarephath Mission High School</h1>
+                    <p class="tagline">Knowledge • Character • Excellence</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="admission.html">Admissions</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="teachers.html">Teachers</a></li>
+                    <li><a href="notices.html" class="active">Notices</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+                <button id="dark-mode-btn"><i class="fas fa-moon"></i></button>
+                <button id="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search...">
+            <button id="close-search"><i class="fas fa-times"></i></button>
+        </div>
+    </div>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Notices</h1>
+            <p>Important announcements and updates</p>
+        </div>
+    </div>
+
+    <section class="notices-section">
+        <div class="container">
+            <div class="notices-list" id="notices-list"></div>
+        </div>
+    </section>
+
+    <section style="padding: 60px 0; background: var(--light-gray);">
+        <div class="container">
+            <div class="section-header">
+                <h2>School Bus Information</h2>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-top: 40px;">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-route"></i></div>
+                    <h3>Bus Routes</h3>
+                    <p>Available across all major areas of the city</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Timings</h3>
+                    <p>Pick up: 7:30 AM - 8:30 AM | Drop off: 1:30 PM - 2:30 PM</p>
+                </div>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-top: 30px;">
+                <div class="feature-card">
+                    <h4><i class="fas fa-user" style="color: var(--royal-blue); margin-right: 10px;"></i>Bhagwat Singh</h4>
+                    <p style="margin-top: 10px;"><i class="fas fa-phone" style="color: var(--gold); margin-right: 10px;"></i><a href="tel:+918962774235">8962774235</a></p>
+                </div>
+                <div class="feature-card">
+                    <h4><i class="fas fa-user" style="color: var(--royal-blue); margin-right: 10px;"></i>Hullas Yadav</h4>
+                    <p style="margin-top: 10px;"><i class="fas fa-phone" style="color: var(--gold); margin-right: 10px;"></i><a href="tel:+916266407014">6266407014</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="images/logo.svg" alt="Logo" class="logo-img">
+                        <h3>Zarephath Mission High School</h3>
+                    </div>
+                    <p>Knowledge • Character • Excellence</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="admission.html">Admissions</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><a href="teachers.html">Teachers</a></li>
+                        <li><a href="notices.html">Notices</a></li>
+                        <li><a href="#">Downloads</a></li>
+                        <li><a href="#">School Bus</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> School Address, City</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+917477258422">7477258422</a></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919131295422">9131295422</a></li>
+                        <li><i class="fas fa-envelope"></i> info@zarephathmission.edu</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zarephath Mission High School. All Rights Reserved.</p>
+                <p>Designed by Gladson Shaji, Administrative Manager</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script>
+        const notices = [
+            { id: 1, title: 'School Reopens from 22 June', date: '15 Jun 2024', category: 'General' },
+            { id: 2, title: 'School Timing: 9:00 AM – 12:00 PM', date: '15 Jun 2024', category: 'Timing' },
+            { id: 3, title: 'Kabir Jayanti Holiday', date: '10 Jun 2024', category: 'Holiday' },
+            { id: 4, title: 'Teacher Document Submission Notice', date: '8 Jun 2024', category: 'Staff' },
+            { id: 5, title: 'Parents Bus Fee Notice', date: '5 Jun 2024', category: 'Fees' },
+            { id: 6, title: 'Admission Open 2024-25', date: '1 Jun 2024', category: 'Admission' },
+            { id: 7, title: 'Vacancy Notice - English Teacher', date: '28 May 2024', category: 'Vacancy' },
+            { id: 8, title: 'Vacancy Notice - Social Science Teacher', date: '28 May 2024', category: 'Vacancy' }
+        ];
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const noticesList = document.getElementById('notices-list');
+            notices.forEach(notice => {
+                const noticeCard = document.createElement('div');
+                noticeCard.className = 'notice-card';
+                noticeCard.innerHTML = `
+                    <div class="notice-content">
+                        <div class="notice-meta">
+                            <span class="notice-date"><i class="far fa-calendar"></i>${notice.date}</span>
+                            <span class="notice-category"><i class="fas fa-tag"></i>${notice.category}</span>
+                        </div>
+                        <h3>${notice.title}</h3>
+                    </div>
+                    <span class="badge">${notice.category}</span>
+                `;
+                noticesList.appendChild(noticeCard);
+            });
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>
